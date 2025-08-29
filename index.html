@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe Finder</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Recipe Finder</h1>
+            <p class="description">Discover delicious recipes from around the world</p>
+        </header>
+
+        <section class="search-section">
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Search by recipe name...">
+                <button id="search-btn">
+                    <i class="fas fa-search"></i> Search
+                </button>
+            </div>
+
+            <div class="filters">
+                <select id="category-filter">
+                    <option value="">All Categories</option>
+                    <!-- Categories will be populated by JavaScript -->
+                </select>
+
+                <select id="area-filter">
+                    <option value="">All Areas</option>
+                    <!-- Areas will be populated by JavaScript -->
+                </select>
+            </div>
+        </section>
+
+        <section class="results-section" id="results-container">
+            <div class="loading">
+                <i class="fas fa-spinner fa-spin"></i> Loading recipes...
+            </div>
+        </section>
+
+        <footer>
+            <p>© 2025 Password Generator | Made with TheMealDB API by Bhushan Gavhane </p>
+        </footer>
+
+    </div>
+
+    <div class="modal" id="recipe-modal">
+        <div class="modal-content">
+            <span class="close-modal" id="close-modal">&times;</span>
+            <div class="recipe-details" id="recipe-details">
+                <!-- Recipe details will be populated by JavaScript -->
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
